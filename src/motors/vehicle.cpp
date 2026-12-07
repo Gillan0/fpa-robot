@@ -3,11 +3,11 @@
 class Vehicle {
 
     private:
-        Motor leftMotor;
-        Motor rightMotor;
+        Motor& leftMotor;
+        Motor& rightMotor;
 
     public:
-        Vehicle(Motor left, Motor right) : leftMotor(left), rightMotor(right) {}
+        Vehicle(Motor& left, Motor& right) : leftMotor(left), rightMotor(right) {}
 
         init() {
             leftMotor.init();

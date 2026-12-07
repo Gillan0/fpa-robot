@@ -22,7 +22,7 @@ const byte DIRB = 7; // Direction control for motor B
 Motor leftMotor(PWMA, DIRA);
 Motor rightMotor(PWMB, DIRB);
 
-Vehicle robot(leftMotor, rightMotor);
+Vehicle robot(&leftMotor, &rightMotor);
 
 
 /**
